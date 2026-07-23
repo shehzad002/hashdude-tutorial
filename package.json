@@ -1,0 +1,14 @@
+{
+  "name": "hashdude-tutorial",
+  "version": "1.0.0",
+  "description": "Simple HashDude tutorial — send to 3 wallets from one master wallet",
+  "type": "module",
+  "scripts": {
+    "send": "node send-to-three.js",
+    "check-config": "node -e \"fetch('https://hashdude.xyz/v1/config').then(r=>r.json()).then(console.log)\""
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5"
+  }
+}
